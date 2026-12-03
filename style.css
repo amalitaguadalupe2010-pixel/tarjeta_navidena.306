@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    font-family: 'Fredoka', sans-serif;
+    background: linear-gradient(135deg, #ffe3ef, #e6e0ff, #dff5ed);
+}
+
+.tarjeta {
+    width: 100%;
+    max-width: 700px;
+    padding: 30px 20px;
+    text-align: center;
+    background: #fffafd;
+    border: 5px solid white;
+    border-radius: 35px;
+    box-shadow: 0 12px 35px #b99ab855;
+}
+
+h1 {
+    color: #e99abb;
+    font-size: 38px;
+}
+
+.subtitulo {
+    color: #a58bc9;
+    font-size: 19px;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 25px;
+}
+
+button {
+    padding: 15px 28px;
+    border: none;
+    border-radius: 30px;
+    background: #f5b6d0;
+    color: white;
+    font-family: inherit;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 5px 12px #e9a9c755;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.07);
+    background: #e99abb;
+}
+
+#mensaje {
+    color: #aa91c9;
+    font-size: 17px;
+}
+
+.sorpresa {
+    display: none;
+    margin-top: 25px;
+    padding: 20px;
+    background: #fff0f6;
+    border-radius: 25px;
+    animation: aparecer 1s ease;
+}
+
+.sorpresa h2 {
+    color: #e99abb;
+}
+
+.sorpresa p {
+    color: #a58bc9;
+}
+
+.imagen-sorpresa {
+    display: block;
+    width: 100%;
+    max-width: 350px;
+    max-height: 400px;
+    margin: 15px auto;
+    object-fit: cover;
+    border: 6px solid white;
+    border-radius: 25px;
+    box-shadow: 0 8px 20px #c9a9d655;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
